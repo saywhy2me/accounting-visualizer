@@ -1,0 +1,26 @@
+date,description,amount,type,reference,vendor
+2026-03-01,Office Rent Payment,2500.00,debit,REF-001,Prime Properties LLC
+2026-03-02,Client Invoice Payment - ABC Corp,8750.00,credit,INV-2026-021,ABC Corp
+2026-03-05,Software Subscription - Accounting Suite,149.99,debit,REF-002,QuickBooks
+2026-03-06,Payroll - March Week 1,12000.00,debit,PAY-001,Internal Payroll
+2026-03-08,Office Supplies Purchase,342.15,debit,REF-003,Staples
+2026-03-10,Client Invoice Payment - XYZ Ltd,5200.00,credit,INV-2026-022,XYZ Ltd
+2026-03-12,Utility Bills - Electricity,218.40,debit,REF-004,City Power Co
+2026-03-13,Sales Revenue - Online,3100.00,credit,REF-005,Stripe
+2026-03-15,Federal Tax Payment Q1,4800.00,debit,TAX-Q1-2026,IRS
+2026-03-18,Marketing - Google Ads,950.00,debit,REF-006,Google LLC
+2026-04-01,Office Rent Payment,2500.00,debit,REF-007,Prime Properties LLC
+2026-04-02,Consulting Revenue,6000.00,credit,INV-2026-023,GHI Partners
+2026-04-06,Payroll - April Week 1,12000.00,debit,PAY-002,Internal Payroll
+2026-04-09,Client Deposit - DEF Inc,2000.00,credit,DEP-001,DEF Inc
+2026-04-12,Internet & Phone,120.00,debit,REF-008,Comcast Business
+2026-04-15,Software Subscription - Accounting Suite,149.99,debit,REF-009,QuickBooks
+2026-04-20,Sales Revenue - Online,4250.00,credit,REF-010,Stripe
+2026-04-22,Office Supplies Purchase,512.80,debit,REF-011,Staples
+2026-04-28,Marketing - Google Ads,1100.00,debit,REF-012,Google LLC
+2026-05-01,Office Rent Payment,2500.00,debit,REF-013,Prime Properties LLC
+2026-05-03,Client Invoice Payment - ABC Corp,9100.00,credit,INV-2026-024,ABC Corp
+2026-05-06,Payroll - May Week 1,12500.00,debit,PAY-003,Internal Payroll
+2026-05-12,Utility Bills - Electricity,235.60,debit,REF-014,City Power Co
+2026-05-18,Consulting Revenue,5500.00,credit,INV-2026-025,GHI Partners
+2026-05-25,Bank Transfer to Savings,5000.00,debit,TRF-001,Internal Transfer
